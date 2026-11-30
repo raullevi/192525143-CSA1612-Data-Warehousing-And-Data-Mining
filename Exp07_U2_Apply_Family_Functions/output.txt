@@ -1,0 +1,20 @@
+$ Rscript exp07.R
+Male Female 
+  1731    470 
+        Survived
+Sex        No Yes
+  Male   1364 367
+  Female  126 344
+       Sex
+Age     Male Female
+  Child   64     45
+  Adult 1667    425
+   mpg    cyl   disp     hp   drat     wt   qsec     vs     am   gear   carb 
+10.400  4.000 71.100 52.000  2.760  1.513 14.500  0.000  0.000  3.000  1.000 
+   mpg    cyl   disp     hp   drat     wt   qsec     vs     am   gear   carb 
+10.400  4.000 71.100 52.000  2.760  1.513 14.500  0.000  0.000  3.000  1.000 
+[1] "list"    "numeric" "numeric"
+    setosa versicolor  virginica 
+     5.006      5.936      6.588 
+    setosa versicolor  virginica 
+     1.462      4.260      5.552

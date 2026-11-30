@@ -1,0 +1,5 @@
+pk <- data.frame(country=c('Denmark','Finland','UK','US'), score=c(32,27,25,16))
+print(pk)
+png('pie_chart_political_knowledge.png', width=650, height=550)
+pie(pk$score, labels=paste0(pk$country, ' (', pk$score, '%)'), col=rainbow(nrow(pk)), main='Political Knowledge by Country')
+dev.off(); cat('Generated pie_chart_political_knowledge.png\n')

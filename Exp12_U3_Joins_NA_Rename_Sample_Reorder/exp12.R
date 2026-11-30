@@ -1,0 +1,6 @@
+df1 <- data.frame(numid=c(12,14,10,11)); df2 <- data.frame(numid=c(13,15,11,12))
+print(merge(df1, df2, by='numid', all.x=T)); print(merge(df1, df2, by='numid', all.y=T))
+print(merge(df1, df2, by='numid', all=T)); print(merge(df1, df2, by=NULL))
+ex <- data.frame(name=c('Anastasia','Dima','Katherine','James','Emily'), score=c(12.5,9,16.5,12,9), attempts=c(1,NA,2,NA,2), qualify=c('yes','no','yes','no','no'))
+ex[is.na(ex)] <- 3; colnames(ex)[1:2] <- c('student_name','avg_score'); set.seed(1)
+print(ex[sample(nrow(ex), 3), c('student_name','attempts','avg_score','qualify')])

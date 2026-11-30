@@ -1,0 +1,5 @@
+print(apply(Titanic, 2, sum)); print(apply(Titanic, c(2,4), sum)); print(apply(Titanic, c(3,2), sum))
+l <- lapply(mtcars, min); s <- sapply(mtcars, min); m <- mapply(min, mtcars)
+print(s); print(m); print(sapply(list(l, s, m), class))
+print(tapply(iris$Sepal.Length, iris$Species, mean))
+print(tapply(iris$Petal.Length, iris$Species, mean))

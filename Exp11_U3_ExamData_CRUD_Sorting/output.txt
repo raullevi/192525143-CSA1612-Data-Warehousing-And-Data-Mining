@@ -1,0 +1,40 @@
+$ Rscript exp11.R
+'data.frame':	0 obs. of  5 variables:
+ $ Ints    : int 
+ $ Doubles : num 
+ $ Chars   : chr 
+ $ Logicals: logi 
+ $ Factors : Factor w/ 0 levels: 
+     ex.name ex.score
+1  Anastasia     12.5
+2       Dima      9.0
+3  Katherine     16.5
+4      James     12.0
+5      Emily      9.0
+6    Michael     20.0
+7    Matthew     14.5
+8      Laura     13.5
+9      Kevin      8.0
+10     Jonas     19.0
+       name score attempts qualify
+1 Anastasia  12.5        1     yes
+2      Dima   9.0        3      no
+       name attempts
+3 Katherine        2
+5     Emily        2
+  score attempts country
+1  12.5        1     USA
+2   9.0        3     USA
+3  16.5        2     USA
+4  12.0        3     USA
+5   9.0        2     USA
+        name score attempts qualify country
+1  Anastasia  12.5        1     yes     USA
+5      Emily   9.0        2      no     USA
+10     Jonas  19.0        1     yes     USA
+3  Katherine  16.5        2     yes     USA
+9      Kevin   8.0        2      no     USA
+8      Laura  13.5        1      no     USA
+7    Matthew  14.5        1     yes     USA
+11    Robert  10.5        1     yes     USA
+12    Sophia   9.0        3      no     USA

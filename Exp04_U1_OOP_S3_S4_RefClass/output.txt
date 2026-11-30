@@ -1,0 +1,29 @@
+$ Rscript exp04.R
+$name
+[1] "mango"
+
+$quantity
+[1] 11
+
+$cost
+[1] 36.5
+
+attr(,"class")
+[1] "fruit"
+An object of class "fruit"
+Slot "name":
+[1] "mango"
+
+Slot "quantity":
+[1] 11
+
+Slot "cost":
+[1] 36.5
+
+Reference class object of class "fruitRef"
+Field "name":
+[1] "mango"
+Field "quantity":
+[1] 11
+Field "cost":
+[1] 36.5

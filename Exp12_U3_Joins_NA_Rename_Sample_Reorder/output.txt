@@ -1,0 +1,39 @@
+$ Rscript exp12.R
+numid
+1    10
+2    11
+3    12
+4    14
+  numid
+1    11
+2    12
+3    13
+4    15
+  numid
+1    10
+2    11
+3    12
+4    13
+5    14
+6    15
+   numid.x numid.y
+1       12      13
+2       14      13
+3       10      13
+4       11      13
+5       12      15
+6       14      15
+7       10      15
+8       11      15
+9       12      11
+10      14      11
+11      10      11
+12      11      11
+13      12      12
+14      14      12
+15      10      12
+16      11      12
+  student_name attempts avg_score qualify
+1    Anastasia        1      12.5     yes
+4        James        3      12.0      no
+3    Katherine        2      16.5     yes

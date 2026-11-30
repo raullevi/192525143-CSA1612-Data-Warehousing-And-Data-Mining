@@ -1,0 +1,7 @@
+counts <- table(mtcars$vs, mtcars$gear); print(counts)
+png('stacked_barplot.png', width=650, height=550)
+barplot(counts, main='Car Distribution by Gears and VS (Stacked)', xlab='Number of Gears', col=c('darkblue','red'), legend=rownames(counts))
+dev.off()
+png('grouped_barplot.png', width=650, height=550)
+barplot(counts, main='Car Distribution by Gears and VS (Grouped)', xlab='Number of Gears', col=c('darkblue','red'), legend=rownames(counts), beside=TRUE)
+dev.off(); cat('Generated stacked_barplot.png and grouped_barplot.png\n')

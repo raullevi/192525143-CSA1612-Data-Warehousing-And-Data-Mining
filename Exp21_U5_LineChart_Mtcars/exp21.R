@@ -1,0 +1,5 @@
+png('line_chart_mtcars.png', width=700, height=550)
+plot(mtcars$mpg, type='o', col='red', xlab='Car Index', ylab='Value', main='Line Chart: mpg vs qsec (mtcars)', ylim=c(10,36))
+lines(mtcars$qsec, type='o', col='green')
+legend('topright', legend=c('mpg','qsec'), col=c('red','green'), lty=1, pch=1)
+dev.off(); cat('Generated line_chart_mtcars.png\n')

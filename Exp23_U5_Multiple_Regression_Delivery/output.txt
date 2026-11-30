@@ -1,0 +1,4 @@
+$ Rscript exp23.R
+(Intercept)      n.prod    distance 
+ 1.74123927  1.86784158  0.01352073 
+Predicted delTime (n.prod=9, distance=450) = 24.63614

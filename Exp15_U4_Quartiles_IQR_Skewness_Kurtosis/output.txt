@@ -1,0 +1,8 @@
+$ Rscript exp15.R
+25%  75% 
+20.5 35.0 
+IQR = 14.5 
+Travel Skew= -0.7371395 Kurt= 1.262199 
+Normal Skew= -0.01767612 Kurt= 0.01319949 
+null device 
+          1

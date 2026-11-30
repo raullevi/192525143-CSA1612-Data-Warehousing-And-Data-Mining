@@ -1,0 +1,5 @@
+f_s3 <- list(name='mango', quantity=11, cost=36.5); class(f_s3) <- 'fruit'; print(f_s3)
+setClass('fruit', slots=list(name='character', quantity='numeric', cost='numeric'))
+f_s4 <- new('fruit', name='mango', quantity=11, cost=36.5); print(f_s4)
+FruitRef <- setRefClass('fruitRef', fields=list(name='character', quantity='numeric', cost='numeric'))
+f_ref <- FruitRef$new(name='mango', quantity=11, cost=36.5); print(f_ref)
