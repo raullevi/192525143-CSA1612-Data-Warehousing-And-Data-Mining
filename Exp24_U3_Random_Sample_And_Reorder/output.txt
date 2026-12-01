@@ -1,0 +1,11 @@
+$ Rscript exp24.R
+name score attempts qualify
+9   Kevin   8.0        2      no
+4   James  12.0        3      no
+7 Matthew  14.5        1     yes
+       name attempts score qualify
+1 Anastasia        1  12.5     yes
+2      Dima        3   9.0      no
+3 Katherine        2  16.5     yes
+4     James        3  12.0      no
+5     Emily        2   9.0      no

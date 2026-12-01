@@ -1,6 +1,0 @@
-$ Rscript exp14.R
-Mean = 60 
-Weighted Mean = 7.7 
-Median = 25 
-Mode = 7 
-SD(age)= 13.21862 Var(age)= 174.732 SD(fat)= 9.254395 Var(fat)= 85.64382

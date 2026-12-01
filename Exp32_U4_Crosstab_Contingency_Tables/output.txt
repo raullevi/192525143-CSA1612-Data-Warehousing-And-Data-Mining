@@ -1,0 +1,16 @@
+$ Rscript exp32.R
+Female   Male 
+    90     87 
+            
+             Average Good Poor Sum
+  N. Ireland      13   20   17  50
+  Scotland        17   15   31  63
+  Wales           17   25   22  64
+  Sum             47   60   70 177
+       
+        Average Good Poor Sum
+  0-15       15    8   19  42
+  16-29      13   17   20  50
+  30-44      10   16   23  49
+  65+         9   19    8  36
+  Sum        47   60   70 177

@@ -1,5 +1,4 @@
 $ Rscript exp01.R
 sqrt(729) = 27 
-Republic Year b = 1950 
-x1 = 0 
-x2 = -2
+b = 1950 
+x1 = 0 | x2 = -2

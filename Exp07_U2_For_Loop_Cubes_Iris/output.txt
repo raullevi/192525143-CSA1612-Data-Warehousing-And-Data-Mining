@@ -1,0 +1,13 @@
+$ Rscript exp07.R
+[1] 1
+[1] 8
+[1] 27
+[1] 64
+[1] 125
+[1] 216
+[1] 343
+[1] "Sepal.Length (12)"
+[1] "Sepal.Width (11)"
+[1] "Petal.Length (12)"
+[1] "Petal.Width (11)"
+[1] "Species (7)"

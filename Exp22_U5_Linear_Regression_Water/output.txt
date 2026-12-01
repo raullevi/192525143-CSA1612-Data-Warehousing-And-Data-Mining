@@ -1,8 +1,0 @@
-$ Rscript exp22.R
-(Intercept)    hardness 
-1646.850837   -3.645474 
-       1        2 
-1449.995 1326.049 
-null device 
-          1 
-Generated linear_regression_water.png

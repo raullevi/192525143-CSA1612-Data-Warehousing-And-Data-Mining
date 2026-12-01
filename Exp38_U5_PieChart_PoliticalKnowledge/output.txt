@@ -1,0 +1,9 @@
+$ Rscript exp38.R
+country score
+1 Denmark    32
+2 Finland    27
+3      UK    25
+4      US    16
+null device 
+          1 
+Generated pie_chart.png

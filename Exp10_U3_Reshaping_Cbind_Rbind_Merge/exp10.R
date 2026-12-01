@@ -1,5 +1,0 @@
-old <- data.frame(city=c('delhi','bangalore','chennai','mumbai'), zipcode=c(123456,789654,698748,456986))
-new <- data.frame(city=c('punjab','kerala'), zipcode=c(456978,569875)); print(rbind(old, new))
-prod <- data.frame(surname=c('Spielberg','Scorsese','Hitchcock','Tarantino','Polanski'), nationality=c('US','US','UK','US','Poland'))
-mov <- data.frame(surname=c('Spielberg','Scorsese','Hitchcock','Hitchcock','Spielberg','Tarantino','Polanski'), title=c('Super 8','Taxi Driver','Psycho','North by Northwest','Catch Me If You Can','Reservoir Dogs','Chinatown'))
-m1 <- merge(prod, mov, by='surname'); print(m1); print(dim(m1))

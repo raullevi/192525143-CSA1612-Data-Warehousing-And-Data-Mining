@@ -1,0 +1,4 @@
+$ Rscript exp39.R
+null device 
+          1 
+Generated line_chart_mtcars.png

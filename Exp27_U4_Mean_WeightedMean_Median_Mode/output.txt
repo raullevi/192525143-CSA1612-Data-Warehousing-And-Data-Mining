@@ -1,0 +1,5 @@
+$ Rscript exp27.R
+Mean = 60 
+Weighted Mean = 7.7 
+Median = 25 
+Mode = 7

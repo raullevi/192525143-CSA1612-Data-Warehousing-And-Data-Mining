@@ -1,0 +1,5 @@
+w <- data.frame(mortality=c(1247,1668,1466,1800,1609,1558,1807,1299,1637,1359,1392,1755,1519,1307,1254,1491,1555,1428,1318,1260), hardness=c(105,17,5,14,18,10,15,78,13,84,73,12,21,78,96,20,39,39,122,21))
+rel <- lm(mortality ~ hardness, data=w); print(coef(rel)); print(predict(rel, data.frame(hardness=c(54,88))))
+png('linear_regression_water.png', width=650, height=500); plot(w$hardness, w$mortality, col='blue', pch=16, main='Mortality vs Hardness', xlab='Hardness', ylab='Mortality'); abline(rel, col='red', lwd=2); dev.off()
+del <- data.frame(n.prod=c(7,3,3,4,6,7,2,7,30,5,16,10), distance=c(560,220,340,80,150,330,110,210,1460,605,688,215), delTime=c(16.68,11.50,12.03,14.88,13.75,18.11,8.00,17.83,79.24,21.50,40.33,21.00))
+m <- lm(delTime ~ n.prod + distance, data=del); print(coef(m)); cat('Pred delTime(9,450)=', predict(m, data.frame(n.prod=9, distance=450)), '\n')

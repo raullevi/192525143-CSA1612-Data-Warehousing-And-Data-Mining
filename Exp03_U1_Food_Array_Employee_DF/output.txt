@@ -1,0 +1,11 @@
+$ Rscript exp03.R
+Vada Dosa Poori
+Pizza       1    4     7
+Sandwich    2    5     8
+Idly        3    6     9
+  Id  Name        Occupation
+1  1  Mala            Doctor
+2  2   Raj Software Engineer
+3  3  Kala             Pilot
+4  4  Mani            Driver
+5  5 Hasid           Teacher

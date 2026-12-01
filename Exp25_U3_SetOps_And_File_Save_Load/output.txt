@@ -1,0 +1,6 @@
+$ Rscript exp25.R
+[1] "a" "b" "c"
+[1] "d" "e"
+[1] "a" "b" "c" "d" "e" "f" "g"
+         size isdir
+data.rda  195 FALSE

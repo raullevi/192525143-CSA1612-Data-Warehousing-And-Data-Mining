@@ -1,0 +1,3 @@
+$ Rscript exp28.R
+SD(age)= 13.21862 | SD(fat)= 9.254395 
+Var(age)= 174.732 | Var(fat)= 85.64382

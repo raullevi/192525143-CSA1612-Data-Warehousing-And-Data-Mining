@@ -1,0 +1,18 @@
+$ Rscript exp19.R
+ex.name ex.score
+1  Anastasia     12.5
+2       Dima      9.0
+3  Katherine     16.5
+4      James     12.0
+5      Emily      9.0
+6    Michael     20.0
+7    Matthew     14.5
+8      Laura     13.5
+9      Kevin      8.0
+10     Jonas     19.0
+       name score attempts qualify
+1 Anastasia  12.5        1     yes
+2      Dima   9.0        3      no
+       name attempts
+3 Katherine        2
+5     Emily        2

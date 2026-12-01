@@ -5,4 +5,4 @@ for d in Exp*/; do
     echo "Running $f..."
     (cd "$d" && Rscript "$(basename "$f")" > /dev/null)
 done
-echo "All 23 R experiments passed!"
+echo "All 40 R experiments passed!"

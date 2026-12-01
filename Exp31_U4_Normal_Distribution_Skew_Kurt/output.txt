@@ -1,0 +1,4 @@
+$ Rscript exp31.R
+Skewness = -0.01767612 | Kurtosis = 0.01319949 
+null device 
+          1

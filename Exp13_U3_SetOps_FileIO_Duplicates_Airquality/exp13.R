@@ -1,6 +1,0 @@
-a <- c('a','b','c','d','e'); b <- c('d','e','f','g')
-print(setdiff(a,b)); print(intersect(a,b)); print(union(a,b))
-save(a, file='data.rda'); print(file.info('data.rda')[,c('size','isdir')])
-ab <- data.frame(a=c(10,20,10,10,40,50,20,30), b=c(10,30,10,20,0,50,30,30))
-print(duplicated(ab)); print(unique(ab))
-aq <- airquality; aq[,c('Solar.R','Wind')] <- NULL; print(head(aq[order(aq[,1]),], 6))

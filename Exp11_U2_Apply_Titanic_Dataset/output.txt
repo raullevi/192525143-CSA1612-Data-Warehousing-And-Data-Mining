@@ -1,0 +1,11 @@
+$ Rscript exp11.R
+Male Female 
+  1731    470 
+        Survived
+Sex        No Yes
+  Male   1364 367
+  Female  126 344
+       Sex
+Age     Male Female
+  Child   64     45
+  Adult 1667    425

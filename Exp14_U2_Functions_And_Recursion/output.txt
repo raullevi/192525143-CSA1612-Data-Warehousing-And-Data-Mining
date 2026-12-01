@@ -1,0 +1,3 @@
+$ Rscript exp14.R
+100F = 37.77778 C
+52 in binary = 110100

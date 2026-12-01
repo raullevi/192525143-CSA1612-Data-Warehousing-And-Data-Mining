@@ -1,6 +1,0 @@
-print(7:11); print(seq(2, 9)); print(seq(6, -4, by=-2)); print(rep(2, 4)); print(rep(c(1, 2), 4))
-x <- matrix(1:9, 3, 3); y <- matrix(9:1, 3, 3)
-print(2 * x); print(y * y); print(t(y)); print(x %*% y)
-v1 <- c(8, 9, 1); v2 <- c(20, 21, 22, 23, 24, 25)
-res <- array(c(v1, v2), dim=c(3,3,2), dimnames=list(c('R1','R2','R3'), c('C1','C2','C3'), c('M1','M2')))
-print(res)

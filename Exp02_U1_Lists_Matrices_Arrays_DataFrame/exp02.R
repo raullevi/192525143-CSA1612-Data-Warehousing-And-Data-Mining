@@ -1,7 +1,0 @@
-print(list(c(10, 20, 30, 40)))
-x <- matrix(c(3, 2, 4, 5), 2, 2); y <- matrix(c(6, 7, 5, 4), 2, 2)
-print(2 * x); print(y * y); print(t(y)); print(x %*% y)
-ar <- array(1:27, c(3,3,3), list(c('Pizza','Sandwich','Idly'), c('Vada','Dosa','Poori'), c('Bread','Biriyani','Chicken65')))
-print(ar[,,1])
-emp <- data.frame(Id=1:5, Name=c('Mala','Raj','Kala','Mani','Hasid'), Occupation=c('Doctor','Software Engineer','Pilot','Driver','Teacher'))
-print(emp)

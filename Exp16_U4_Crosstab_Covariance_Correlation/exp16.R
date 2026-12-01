@@ -1,6 +1,0 @@
-set.seed(10); Survey <- data.frame(age=sample(c('0-15','16-29','30-44','65+'),177,T), sex=sample(c('Male','Female'),177,T), country=sample(c('Scotland','Wales','N. Ireland'),177,T), Health=sample(c('Good','Average','Poor'),177,T))
-print(addmargins(table(Survey$country, Survey$Health)))
-print(addmargins(table(Survey$age, Survey$Health)))
-ph <- data.frame(A=c(18,2,20), B=c(22,28,10), C=c(20,40,40))
-cat('cov(B,C)=', cov(ph$B, ph$C), 'cor(B,C)=', cor(ph$B, ph$C), '\n')
-print(cov(ph)); print(cor(ph))

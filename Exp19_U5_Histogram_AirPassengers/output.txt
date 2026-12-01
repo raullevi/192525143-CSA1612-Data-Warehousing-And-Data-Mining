@@ -1,4 +1,0 @@
-$ Rscript exp19.R
-null device 
-          1 
-Generated histogram_airpassengers.png
